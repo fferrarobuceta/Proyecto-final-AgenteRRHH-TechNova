@@ -171,21 +171,6 @@ Además se usa el **Error Trigger** de n8n para capturar fallos inesperados de c
 | `workflow-agente-rrhh.json` | Workflow exportado desde n8n |
 | `README.md` | Este documento |
 | `capturas/` | Capturas del canvas y de ejecuciones de prueba |
-| (opcional) `prompt/system-prompt.txt` | System prompt en archivo separado |
+| `prompt/system-prompt.txt` | System prompt en archivo separado |
 
-> **Importante**: antes de subir el `.json`, revisar que no queden API keys ni contraseñas en los nodos.
-
----
-
-## 8. Checklist de entrega
-
-- [x] Repositorio público de GitHub
-- [x] Archivo `.json` del workflow funcional
-- [x] README con caso de negocio y ROI
-- [x] Justificación del modelo (local vs cloud)
-- [x] Justificación del Vector Store y de la estrategia RAG
-- [x] Explicación de por qué se necesita un AI Agent con RAG
-- [x] System Prompt completo visible
-- [x] Al menos dos puntos de manejo de errores documentados
-- [x] Capturas del canvas y de una ejecución exitosa
 - [x] El workflow tiene al menos dos entradas, RAG, AI Agent y camino de errores
