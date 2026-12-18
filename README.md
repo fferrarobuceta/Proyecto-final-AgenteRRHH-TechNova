@@ -172,5 +172,3 @@ Además se usa el **Error Trigger** de n8n para capturar fallos inesperados de c
 | `README.md` | Este documento |
 | `capturas/` | Capturas del canvas y de ejecuciones de prueba |
 | `prompt/system-prompt.txt` | System prompt en archivo separado |
-
-- [x] El workflow tiene al menos dos entradas, RAG, AI Agent y camino de errores
