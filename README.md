@@ -403,20 +403,3 @@ Los pasos detallados están en `GUIA-PASOS.md`.
 
 > **Importante**: el `.json` no contiene claves (n8n solo guarda el nombre de las credenciales) y los emails e ID personales fueron reemplazados por `PEGAR_AQUI_...`.
 
----
-
-## 11. Checklist de entrega
-
-- [ ] Repositorio público de GitHub
-- [x] Archivo `.json` del workflow (exportado desde la instancia real después de las pruebas)
-- [x] README con caso de negocio y ROI
-- [x] Justificación del modelo (local vs cloud)
-- [x] Justificación del Vector Store y de la estrategia RAG
-- [x] Explicación de por qué se necesita un AI Agent con RAG
-- [x] System Prompt completo visible
-- [x] Al menos dos puntos de manejo de errores documentados
-- [ ] Capturas del canvas y de una ejecución exitosa (`capturas/01-canvas.png` y `capturas/02-ejecucion-exitosa.png`)
-- [ ] Captura de una ejecución exitosa por webhook o Sheets (`capturas/05-ejecucion-webhook-sheets.png`)
-- [ ] Captura de la ejecución del Error Trigger en verde (`capturas/06-ejecucion-error-trigger.png`)
-- [ ] Captura del email enviado por el Error Trigger (`capturas/07-email-error-trigger.png`)
-- [x] El workflow tiene al menos dos entradas, RAG, AI Agent y camino de errores (verificado con las pruebas reales, sección 7)
